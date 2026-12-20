@@ -1,0 +1,55 @@
+/* Portable Shikimori terminal. Page scope: this block only. */
+#profiles_show .pr-terminal {
+  --pr-bg: #142537;
+  --pr-panel: #1c344b;
+  --pr-fg: #f0f7ff;
+  --pr-accent: #8be2ff;
+  --pr-line: #527a98;
+  box-sizing: border-box;
+  width: min(100%, 42rem);
+  margin: 0.75rem 0;
+  padding: clamp(0.75rem, 3vw, 1.15rem);
+  border: 1px solid var(--pr-line);
+  border-radius: 0.65rem;
+  background: var(--pr-bg);
+  color: var(--pr-fg);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+#profiles_show .pr-terminal:has(.pr-switch .b-spoiler_block.is-opened) {
+  --pr-bg: #122723;
+  --pr-panel: #1b3830;
+  --pr-fg: #f1fbf6;
+  --pr-accent: #b6f299;
+  --pr-line: #619787;
+}
+#profiles_show .pr-terminal .pr-heading {
+  color: var(--pr-accent);
+  font-weight: 750;
+  letter-spacing: 0.08em;
+}
+#profiles_show .pr-terminal :is(.pr-brief, .pr-radio) {
+  margin-block: 0.65rem;
+  padding: 0.75rem;
+  border-inline-start: 2px solid var(--pr-line);
+  border-radius: 0.25rem;
+  background: var(--pr-panel);
+}
+#profiles_show .pr-terminal .pr-tag {
+  display: inline-block;
+  margin-inline-end: 0.45em;
+  color: var(--pr-accent);
+  font-weight: 700;
+}
+#profiles_show .pr-terminal :is(a, .b-spoiler_block > span) {
+  color: var(--pr-accent);
+}
+#profiles_show .pr-terminal a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+#profiles_show .pr-terminal :is(a, [tabindex], summary):focus-visible {
+  outline: 2px solid var(--pr-accent);
+  outline-offset: 3px;
+  border-radius: 0.15rem;
+}

@@ -1,0 +1,13 @@
+[div=pr-terminal]
+[div=pr-heading]PROFILE TERMINAL[/div]
+[div=pr-switch][spoiler=Ночной режим]Ночной режим открыт. Закрой этот блок, чтобы вернуться к дневной палитре.[/spoiler][/div]
+[div=pr-brief]
+[b]Подборка[/b]
+Здесь можно описать один любимый тайтл и объяснить, чем он зацепил. Добавьте ссылку, чтобы читатель мог открыть его карточку.
+[/div]
+[div=pr-radio]
+[b]Радио[/b]
+[div=pr-song][div=pr-tag]OP[/div]Название опенинга[/div]
+[div=pr-song][div=pr-tag]ED[/div]Название эндинга[/div]
+[/div]
+[/div]
